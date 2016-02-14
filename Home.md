@@ -9,7 +9,7 @@
 6. WorldviewMetric - мировоззрение (пример: чем больше в коментариях либералов, тем меньше оценка актуальности их комментариев с точки зрения этой метрики)
 
 
-####Model
+####Модель
 * SubjectActuality(object, subject) = SUM(Metric_i(object, subject) * Weight_i)
 
 где Weight_i - весовой коэффициент метрики, причём:
