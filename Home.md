@@ -1,6 +1,6 @@
-#CAS. Content analysis system
+###CAS. Content analysis system
 
-###Метрики актуальности контента
+####Метрики актуальности контента
 1. ViralityMetric - репосты
 2. LikingMetric - лайки
 3. RelevanceMetric - релевантность (к посту или по цепочке комментариев)
@@ -9,7 +9,7 @@
 6. WorldviewMetric - мировоззрение (пример: чем больше в коментариях либералов, тем меньше оценка актуальности их комментариев с точки зрения этой метрики)
 
 
-###Model
+####Model
 * SubjectActuality(object, subject) = SUM(Metric_i(object, subject) * Weight_i)
 
 где Weight_i - весовой коэффициент метрики, причём:
